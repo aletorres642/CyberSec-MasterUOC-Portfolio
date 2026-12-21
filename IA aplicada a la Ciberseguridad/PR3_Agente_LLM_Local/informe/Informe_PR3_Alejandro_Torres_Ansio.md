@@ -6,7 +6,7 @@ En esta práctica construyo un único agente de seguridad, el Agente 1 (Scanner)
 
 Como framework de agentes elegí LangChain. Permite definir la herramienta de Nmap como una tool que el agente puede llamar y conectar con el modelo local de Ollama, y encaja con el flujo de la práctica, en el que el modelo solo propone ajustes y es el propio agente quien los valida y ejecuta la tool. Además, el material de la asignatura incluye un ejemplo de tool que escanea puertos con este framework, que puedo tomar como base. Descarté CrewAI porque está pensado para coordinar varios agentes y aquí solo hay uno. Como modelo uso llama3.1:8b, el mismo que aparece en el ejemplo del enunciado y que cabe en los 8 GB de memoria de mi GPU.
 
-El informe sigue el orden en que fui trabajando. Primero explico cómo preparé el entorno, después cómo construí y ejecuté el agente y por último interpreto los resultados de findings.json. Para no alargar el informe, de cada módulo muestro solo los fragmentos clave. El código completo está en la carpeta `src/` del ZIP.
+El informe sigue el orden en que fui trabajando. Primero explico cómo preparé el entorno, después cómo construí y ejecuté el agente y por último interpreto los resultados de findings.json. Para no alargar el informe, de cada módulo muestro solo los fragmentos clave. El código completo está en la carpeta `src/` de este repositorio.
 
 ## Tarea A: preparación del entorno
 
