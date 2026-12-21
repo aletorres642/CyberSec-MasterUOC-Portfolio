@@ -123,7 +123,7 @@ Al repetir la misma consulta desde el host, el servidor ya solo responde "no dis
 
 ![R4_T6_03_version_oculta.png](../evidencias/R4_T6_03_version_oculta.png)
 
-La segunda debilidad era la prueba de Lynis sobre disponer de al menos dos servidores de nombres que respondan. He instalado el paquete bind9-dnsutils, que incluye dig, y he configurado en /etc/resolv.conf dos servidores: el propio DNS de holonet (172.17.0.2) y, como servidor adicional, el de OpenDNS (208.67.222.222). He comprobado con dig que los dos resuelven el dominio [uoc.edu](http://uoc.edu).
+La segunda debilidad era la prueba de Lynis sobre disponer de al menos dos servidores de nombres que respondan. He instalado el paquete bind9-dnsutils, que incluye dig, y he configurado en /etc/resolv.conf dos servidores: el propio DNS de holonet (172.17.0.2) y, como servidor adicional, el de OpenDNS (208.67.222.222). He comprobado con dig que los dos resuelven el dominio uoc.edu.
 
 Al principio había puesto el servidor local como 127.0.0.1, pero el registro de Lynis indicaba que se saltaba la prueba porque había un resolutor local en resolv.conf. Por eso lo he sustituido por la dirección IP de holonet, que corresponde al mismo servidor.
 
@@ -185,7 +185,7 @@ También he comprobado con nc que las conexiones a los cuatro servicios permitid
 
 ![R4_T8_06_servicios_ok.png](../evidencias/R4_T8_06_servicios_ok.png)
 
-Finalmente, para ver el log desde el host he activado [net.netfilter.nf](http://net.netfilter.nf)_log_all_netns y he intentado conectarme por SSH al puerto 22. La conexión ha sido rechazada con "Connection refused" y en dmesg aparecen las dos líneas del mensaje con la IP de origen 172.17.0.1 y el puerto de destino 22. También se ve el intento que había hecho antes el propio nmap.
+Finalmente, para ver el log desde el host he activado `net.netfilter.nf_log_all_netns` y he intentado conectarme por SSH al puerto 22. La conexión ha sido rechazada con "Connection refused" y en dmesg aparecen las dos líneas del mensaje con la IP de origen 172.17.0.1 y el puerto de destino 22. También se ve el intento que había hecho antes el propio nmap.
 
 ![R4_T8_07_puerto22_log.png](../evidencias/R4_T8_07_puerto22_log.png)
 
