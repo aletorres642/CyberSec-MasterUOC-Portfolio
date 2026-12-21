@@ -2,7 +2,7 @@
 
 Agente de seguridad (Agente 1, Scanner) que usa un modelo de lenguaje local servido por Ollama. El modelo solo propone ajustes para un escaneo Nmap, el agente los valida y es la herramienta `nmap_tool` quien ejecuta el escaneo contra OWASP Juice Shop (`127.0.0.1:3000`). El XML resultante se normaliza a `findings.json`.
 
-- `informe/`: informe de la práctica en PDF
+- `informe/`: informe de la práctica en Markdown
 - `evidencias/`: capturas numeradas en el orden del informe
 - `src/`: código del agente (propuesta del LLM, validación, herramienta Nmap, normalización)
 - `scripts/`: pruebas sueltas de cada módulo
