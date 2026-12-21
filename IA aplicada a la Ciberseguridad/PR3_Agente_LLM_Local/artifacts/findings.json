@@ -1,0 +1,106 @@
+{
+  "target": {
+    "host": "127.0.0.1",
+    "url": "http://127.0.0.1:3000",
+    "hostname": "localhost"
+  },
+  "services": [
+    {
+      "name": "ppp",
+      "port": 3000,
+      "protocol": "tcp",
+      "state": "open",
+      "product": "unknown",
+      "version": "unknown",
+      "evidence": "nmap-service-info",
+      "detection_method": "table",
+      "confidence": 3,
+      "fingerprint_available": true
+    }
+  ],
+  "issues": [
+    {
+      "id": "service-not-fully-identified",
+      "severity": "info",
+      "port": 3000,
+      "title": "Servicio no identificado del todo por Nmap",
+      "description": "Nmap informa del servicio 'ppp' en el puerto 3000 con método 'table' y confianza 3, y no ha obtenido producto ni versión.",
+      "evidence": "nmap-service-info"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "artifacts/nmap.xml",
+      "type": "nmap-xml",
+      "hash": {
+        "sha256": "2f572856bb0e5d923e50beabdc0b6c40fce5d558f6e39d25e52720a2169276ea"
+      }
+    },
+    {
+      "path": "artifacts/nmap_run_info.json",
+      "type": "nmap-run-info",
+      "hash": {
+        "sha256": "57df501735fc4c8225ecd163d72ca31039d1b72317c1e3ea4dab93205bf8ea4c"
+      }
+    },
+    {
+      "path": "artifacts/agent1_llm_log.json",
+      "type": "llm-log",
+      "hash": {
+        "sha256": "157b5dfa589e397a1a47f376969d0f3c51f261255f331e6ed82801c6f7b3ed8a"
+      }
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-19T14:29:57+00:00",
+    "nmap_version": "7.991",
+    "nmap_cmd": "nmap -sV -p 3000 --host-timeout 90s --max-retries 1 -oX artifacts/nmap.xml 127.0.0.1",
+    "nmap_xml_args": "/usr/lib/nmap/nmap --privileged -sV -p 3000 --host-timeout 90s --max-retries 1 -oX artifacts/nmap.xml 127.0.0.1",
+    "os": "unknown",
+    "scan": {
+      "started_at": "2026-12-19T14:29:45+00:00",
+      "finished_at": "2026-12-19T14:29:57+00:00",
+      "elapsed_seconds": 11.51,
+      "exit": "success"
+    },
+    "execution": {
+      "started_at": "2026-12-19T14:29:45+00:00",
+      "finished_at": "2026-12-19T14:29:57+00:00",
+      "duration_seconds": 11.56,
+      "return_code": 0
+    },
+    "agent": {
+      "llm_model": "llama3.1:8b",
+      "temperature": 0,
+      "overrides_proposed": {
+        "host": "127.0.0.1",
+        "port": 3000,
+        "host_timeout": "90s",
+        "max_retries": 1,
+        "use_sV": true
+      },
+      "overrides_accepted": true,
+      "validation_errors": [],
+      "final_config": {
+        "host": "127.0.0.1",
+        "port": 3000,
+        "use_sV": true,
+        "host_timeout": "90s",
+        "max_retries": 1,
+        "output_path": "artifacts/nmap.xml"
+      }
+    },
+    "environment": {
+      "python": "3.13.15",
+      "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+      "packages": {
+        "langchain": "1.7.0",
+        "langchain-core": "1.9.5",
+        "langchain-ollama": "1.2.0",
+        "ollama": "0.6.5",
+        "xmltodict": "1.1.1",
+        "jsonschema": "4.26.0"
+      }
+    }
+  }
+}

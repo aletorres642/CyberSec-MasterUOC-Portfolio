@@ -1,0 +1,1 @@
+2026-12-19T14:29:45+00:00 | rc=0 | nmap -sV -p 3000 --host-timeout 90s --max-retries 1 -oX artifacts/nmap.xml 127.0.0.1

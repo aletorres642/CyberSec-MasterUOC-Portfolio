@@ -1,0 +1,12 @@
+[14:29:33 UTC] Agente 1 (Scanner) iniciado. Configuración base: {"host": "127.0.0.1", "port": 3000, "use_sV": true, "host_timeout": "120s", "max_retries": 1, "output_path": "artifacts/nmap.xml"}
+[14:29:33 UTC] [1/4] Consultando al LLM local (llama3.1:8b, temperatura 0) para proponer ajustes
+[14:29:45 UTC]       Ajustes propuestos: {"host": "127.0.0.1", "port": 3000, "host_timeout": "90s", "max_retries": 1, "use_sV": true}
+[14:29:45 UTC] [2/4] Validando los ajustes propuestos
+[14:29:45 UTC]       Ajustes aceptados
+[14:29:45 UTC]       Configuración final: {"host": "127.0.0.1", "port": 3000, "use_sV": true, "host_timeout": "90s", "max_retries": 1, "output_path": "artifacts/nmap.xml"}
+[14:29:45 UTC] [3/4] Ejecutando Nmap con la tool
+[14:29:57 UTC]       Comando: nmap -sV -p 3000 --host-timeout 90s --max-retries 1 -oX artifacts/nmap.xml 127.0.0.1
+[14:29:57 UTC]       Return code: 0
+[14:29:57 UTC] [4/4] Normalizando nmap.xml a findings.json
+[14:29:57 UTC]       Generados artifacts/findings.json y artifacts/SHA256SUMS.txt
+[14:29:57 UTC] Agente 1 terminado

@@ -1,0 +1,10 @@
+{
+  "command": "nmap -sV -p 3000 --host-timeout 90s --max-retries 1 -oX artifacts/nmap.xml 127.0.0.1",
+  "nmap_version": "Nmap version 7.991 ( https://nmap.org )",
+  "return_code": 0,
+  "started_at": "2026-12-19T14:29:45+00:00",
+  "finished_at": "2026-12-19T14:29:57+00:00",
+  "duration_seconds": 11.56,
+  "output_path": "artifacts/nmap.xml",
+  "stderr": ""
+}
