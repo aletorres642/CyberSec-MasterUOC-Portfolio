@@ -17,7 +17,6 @@ Selección de laboratorios prácticos, arquitectura de red y bastionado de siste
 | [**IA aplicada a la Ciberseguridad · PR2 Detección de intrusiones**](./IA%20aplicada%20a%20la%20Ciberseguridad/PR2_Deteccion_Intrusiones) | Detector de intrusiones binario con Random Forest sobre 8.000 flujos de red sintéticos (tráfico normal y cuatro familias de ataque): preprocesado con pipeline, división estratificada, búsqueda de 72 combinaciones de hiperparámetros con validación cruzada e importancia de variables por permutación. | Python, scikit-learn, pandas, matplotlib, Jupyter |
 | [**IA aplicada a la Ciberseguridad · PR3 Agente con LLM local**](./IA%20aplicada%20a%20la%20Ciberseguridad/PR3_Agente_LLM_Local) | Agente de seguridad con un modelo de lenguaje local: el LLM solo propone ajustes en JSON para un escaneo Nmap, el agente los valida con reglas estrictas y es la herramienta quien ejecuta el escaneo contra OWASP Juice Shop. El resultado se normaliza a un `findings.json` con hashes SHA-256 para garantizar su integridad. | Python, LangChain, Ollama (llama3.1:8b), Nmap, Docker, OWASP Juice Shop, jsonschema |
 | [**Privacidad · PR1 Publicación de datos**](./Privacidad/PR1_Publicacion_Datos) | Análisis del riesgo de reidentificación al publicar datos de un hospital y anonimización de un conjunto de datos con jerarquías de generalización, k-anonimato y otros modelos de privacidad, buscando el equilibrio entre privacidad y pérdida de información. | ARX Data Anonymization Tool |
-| [**Privacidad · PR2 Subasta digital segura y ZKP**](./Privacidad/PR2_Subasta_Digital_ZKP) | Diseño de un protocolo de subasta de sobre cerrado que oculta las ofertas hasta el cierre y evita que se puedan cambiar, primero con compromisos basados en hash y después con firma digital contra la suplantación. Segunda parte: protocolo de conocimiento cero para demostrar que un mapa tiene una 3-coloración sin revelarla, con compromisos, desafío sobre una arista y permutación de colores en cada ronda. | Funciones hash, compromisos criptográficos, firma digital, pruebas de conocimiento cero (ZKP) |
 
 ## Herramientas y tecnologías
 
@@ -27,7 +26,7 @@ Selección de laboratorios prácticos, arquitectura de red y bastionado de siste
 - **Entornos de laboratorio**: Kathará, Docker, Kali Linux, Ubuntu Server
 - **Análisis de datos**: Python, pandas, NumPy, scikit-learn, matplotlib, seaborn, Jupyter Notebook
 - **IA aplicada a la seguridad**: LangChain, Ollama (llama3.1:8b), jsonschema, OWASP Juice Shop
-- **Privacidad y anonimización**: ARX Data Anonymization Tool, compromisos con hash, firma digital, pruebas de conocimiento cero (ZKP)
+- **Privacidad y anonimización**: ARX Data Anonymization Tool
 
 ## Aviso
 
